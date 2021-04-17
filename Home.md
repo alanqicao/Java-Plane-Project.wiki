@@ -3,17 +3,17 @@
 
 
 Test your hand at avoiding the floating bombs while flying through space. The bombs move in random directions and bounce off the walls to return to haunt you again and again. Avoid the bombs for as long as you can and achieve the high score.
+ 
+## Programming Environment
 
-
-### Created with:  **Eclipse IDE**
-
-### Written in:  **JAVA ver. 8.1**
+- Created with:  **Eclipse IDE**
+- Written in:  **JAVA ver. 8.1**
 
 ## Programmers:
 
-**Qi Cao** – alanqicao@gmail.com
-**Jonathan Bodily** – jonathan888b@gmail.com
-**Terry Stidd** – t.stidd28237@gmail.com
+- **Qi Cao** – alanqicao@gmail.com
+- **Jonathan Bodily** – jonathan888b@gmail.com
+- **Terry Stidd** – t.stidd28237@gmail.com
 
 ## Playing the Game:
 
@@ -99,21 +99,22 @@ private void playGame(Graphics g, Color c) {
 
 ## Variables List:
 
-- Plane plane = new Plane(planeImage, 450, 450);
-- Button playButton = new Button(playButtonImage, 180, 300);
-- Button tryAgainButton = new Button(tryAgainImage, 150, 300);
-- Button menuButton = new Button(menuButtonImage, 250, 300);
-- Button upButton = new Button(upArrow, 350, 310);
-- Button downButton = new Button(downArrow, 350, 340);
-- Button[] banner = new Button[5];
+```
+Plane plane = new Plane(planeImage, 450, 450);
+Button playButton = new Button(playButtonImage, 180, 300);
+Button tryAgainButton = new Button(tryAgainImage, 150, 300);
+Button menuButton = new Button(menuButtonImage, 250, 300);
+Button upButton = new Button(upArrow, 350, 310);
+Button downButton = new Button(downArrow, 350, 340);
+Button[] banner = new Button[5];
 
-- Explode explosion;
-- Date startTime;
-- Date endTime;
-- static int period;
-- static int level = 1;
-- Bullet[] bullets;
-
+Explode explosion;
+Date startTime;
+Date endTime;
+static int period;
+static int level = 1;
+Bullet[] bullets;
+```
 
 ## Possible Additions / Future Upgrades:
 
@@ -130,6 +131,8 @@ In the future we are looking to:
 We hope you have fun playing the game. Feel free to make additions or updates to this program. All we ask is that you send us a copy of your updates. We are new programmers and would love your input and suggestions. Thanks
 
 t.stidd28237@gmail.com
+
 alanqicao@gmail.com
+
 jonathan888b@gmail.com
 
